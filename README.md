@@ -55,8 +55,8 @@ A QR code with payment details
 
 💡 Example
 
-Initial weight: 14.2
-Final weight: 8.7
+Initial weight: 2000 gm
+Final weight: 7000 gm
 
-Gas used    : 5.5 kg
+Gas filled    : 5 kg
 Amount      : ₹1375.00
